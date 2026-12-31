@@ -9,14 +9,14 @@ It showcases fitness services, promotes healthy habits, and provides a BMI calcu
 
 ## Features
 
-- **Navigation Bar** Easy navigation across sections
-- **Hero Section** Engaging fitness banner with call-to-action
-- **Habits Section** Promotes healthy fitness habits
-- **Exercise Run Section** Highlights workout and activity benefits
-- **BMI Calculator** Helps users calculate their Body Mass Index
-- **Team Section** Displays fitness trainers and experts
-- **Footer** Includes contact info & social links
-- **Responsive Design** Optimized for all devices
+- **Navigation Bar** - Easy navigation across sections
+- **Hero Section** - Engaging fitness banner with call-to-action
+- **Habits Section** - Promotes healthy fitness habits
+- **Exercise Run Section** - Highlights workout and activity benefits
+- **BMI Calculator** - Helps users calculate their Body Mass Index
+- **Team Section** - Displays fitness trainers and experts
+- **Footer** - Includes contact info & social links
+- **Responsive Design** - Optimized for all devices
 
 ---
 
