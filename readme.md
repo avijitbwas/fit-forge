@@ -3,24 +3,24 @@
 **Fit Forge** is a responsive fitness related web landing page built with **HTML**, **Bootstrap**, and **custom CSS**.  
 It showcases fitness services, promotes healthy habits, and provides a BMI calculator to engage users.
 
-[🔗 Live Demo](https://avijitbwas.github.io/fit-forge)
+[Live Demo](https://avijitbwas.github.io/fit-forge)
 
 ---
 
-## ✨ Features
+## Features
 
-- 🧭 **Navigation Bar** – Easy navigation across sections  
-- 🦾 **Hero Section** – Engaging fitness banner with call-to-action  
-- 🔄 **Habits Section** – Promotes healthy fitness habits  
-- 🏃 **Exercise Run Section** – Highlights workout and activity benefits  
-- 🧮 **BMI Calculator** – Helps users calculate their Body Mass Index  
-- 👥 **Team Section** – Displays fitness trainers and experts  
-- 📑 **Footer** – Includes contact info & social links  
-- 📱 **Responsive Design** – Optimized for all devices  
+- **Navigation Bar** – Easy navigation across sections
+- **Hero Section** – Engaging fitness banner with call-to-action
+- **Habits Section** – Promotes healthy fitness habits
+- **Exercise Run Section** – Highlights workout and activity benefits
+- **BMI Calculator** – Helps users calculate their Body Mass Index
+- **Team Section** – Displays fitness trainers and experts
+- **Footer** – Includes contact info & social links
+- **Responsive Design** – Optimized for all devices
 
 ---
 
-## 💻 Built With
+## Built With
 
 - **HTML5**
 - **Bootstrap 5**
@@ -28,7 +28,7 @@ It showcases fitness services, promotes healthy habits, and provides a BMI calcu
 
 ---
 
-## 📁 Folder Structure
+## Folder Structure
 
 ```
 fit-forge/
@@ -44,29 +44,34 @@ fit-forge/
 
 ---
 
-## 🖼️ Screenshots
+## Screenshots
 
-###  Hero Section & Navbar
+### Hero Section & Navbar
 
 ![Hero Section](./preview/hero.png)
 
-###  Team
+### Team
 
-![Car Listings](./preview/team.png)
+![Team](./preview/team.png)
 
 ### Full Page Preview
 
-![Footer](./preview/full%20preview.png)
+![Full Page Preview](./preview/full%20preview.png)
 
 ---
 
-## 🚀 How to Use Locally
+## How to Use Locally
 
 1. **Clone the repository**
    ```bash
    git clone https://github.com/avijitbwas/fit-forge.git
    cd fit-forge
    ```
+2. **Open the project**
+
+   Open `index.html` in your browser.
+
+---
 
 # 👤 Author
 
@@ -75,7 +80,7 @@ fit-forge/
 ## :mailbox: Reach me out
 
 <p align="left">
-<a href="avijit0ae@gmail.com" target="_blank">
+<a href="mailto:avijit0ae@gmail.com" target="_blank">
   <img align="center" src="https://raw.githubusercontent.com/avijitbwas/assets/refs/heads/main/icons/mail.png" alt="Email" height="35" width="35" />
 </a>
 <a href="https://www.linkedin.com/in/avijitbwasb" target="_blank">
